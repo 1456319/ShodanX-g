@@ -67,14 +67,14 @@ export class AppComponent {
       this.storage.isDarkTheme().then((res) => {
         document.body.classList.toggle('dark', res);
         this.isDarkTheme = res;
-        // console.log('isDarkTheme = ' + res);
+
       })
 
       const toggle = document.querySelector('#themeToggle');
-      console.log(toggle);
+
 
       toggle.addEventListener('ionChange', (ev) => {
-        console.log(ev);
+
         document.body.classList.toggle('dark', (<any>ev).detail.checked);
         this.storage.setDarkTheme((<any>ev).detail.checked);
       });
